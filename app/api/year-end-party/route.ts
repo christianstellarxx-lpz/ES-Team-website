@@ -6,7 +6,7 @@ const MAX_FILE_BYTES = 8 * 1024 * 1024;
 const ALLOWED_TYPES = /^(image\/.+|application\/pdf)$/;
 // Per-person prices; the total is multiplied by headcount (registrant + guests).
 // Keep in sync with PAYMENT_OPTIONS in components/YearEndPartyForm.tsx.
-const PRICES: Record<string, number> = { Downpayment: 2000, "Full payment": 4000 };
+const PRICES: Record<string, number> = { Downpayment: 1500, "Full payment": 3000 };
 
 function field(formData: FormData, name: string) {
   const value = formData.get(name);
@@ -67,7 +67,7 @@ export async function POST(request: Request) {
 
   const payload = {
     event: "2nd Annual ES Team Year End Getaway",
-    event_dates: "Dec. 12-14, 2026",
+    event_dates: "Dec. 13-14, 2026",
     full_name: name,
     first_name: firstName,
     last_name: rest.join(" "),

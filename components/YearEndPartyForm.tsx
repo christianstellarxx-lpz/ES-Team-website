@@ -10,8 +10,8 @@ const MAX_FILE_BYTES = 8 * 1024 * 1024;
 // Per-person prices; the total is multiplied by headcount (registrant + guests).
 // Keep in sync with PRICES in app/api/year-end-party/route.ts.
 const PAYMENT_OPTIONS = [
-  { value: "Downpayment", perPerson: 2000 },
-  { value: "Full payment", perPerson: 4000 },
+  { value: "Downpayment", perPerson: 1500 },
+  { value: "Full payment", perPerson: 3000 },
 ];
 
 const peso = (n: number) => `₱${n.toLocaleString("en-PH")}`;

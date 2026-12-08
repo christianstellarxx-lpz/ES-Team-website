@@ -8,61 +8,49 @@ import {
   FiMapPin,
   FiGift,
   FiCreditCard,
-  FiDroplet,
-  FiCompass,
+  FiHome,
+  FiSunrise,
+  FiStar,
   FiFeather,
-  FiCoffee,
-  FiHeart,
-  FiMic,
   FiExternalLink,
   FiDownload,
 } from "react-icons/fi";
 import Aurora from "./Aurora";
 import YearEndPartyForm from "./YearEndPartyForm";
 
-const VENUE_URL = "https://www.facebook.com/DavaoBambooSanctuaryandEcologicalPark";
+const VENUE_URL = "https://www.facebook.com/profile.php?id=61568799107121";
 const VENUE_VIDEO_URL =
-  "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1663939604287020%2F&show_text=false&width=267&t=0";
+  "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F4179355688867563%2F&show_text=false&width=267&t=0";
 
 const PAYMENT_QR = { src: "/year-end-party/payment-qr.jpg", fileName: "ES-Team-Year-End-Payment-QR.jpg" };
 
 const DETAILS = [
-  { Icon: FiCalendar, label: "When", value: "Dec. 12–14, 2026" },
-  { Icon: FiMapPin, label: "Where", value: "Davao Bamboo Sanctuary & Ecological Park" },
-  { Icon: FiCreditCard, label: "Fee", value: "₱4,000 per person · ₱2,000 downpayment" },
+  { Icon: FiCalendar, label: "When", value: "Dec. 13–14, 2026 · Check-in 2 PM, check-out 11 AM" },
+  { Icon: FiMapPin, label: "Where", value: "Villa de Eduardo, Calinan, Davao City" },
+  { Icon: FiCreditCard, label: "Fee", value: "₱3,000 per person · ₱1,500 downpayment" },
   { Icon: FiGift, label: "Exchange Gift", value: "₱500 minimum" },
 ];
 
 const AMENITIES = [
   {
-    Icon: FiDroplet,
-    title: "Spring-Fed Swimming Pool",
-    description: "A natural, non-chlorinated pool (3–6 ft deep) fed by cool, crystal-clear flowing spring water.",
+    Icon: FiHome,
+    title: "Luxurious Private Villa",
+    description: "A private villa just for us — a perfect retreat to relax and celebrate the year together.",
   },
   {
-    Icon: FiCompass,
-    title: "Adventure & Recreation",
-    description: "Kayaking, a monkey bridge, foam/practice archery, a fish spa, basketball, and fishing areas.",
+    Icon: FiSunrise,
+    title: "Panoramic Mountain Views",
+    description: "Stunning, breathtaking views of the surrounding mountains and natural landscape.",
+  },
+  {
+    Icon: FiStar,
+    title: "Modern Amenities",
+    description: "Modern comforts blended seamlessly with the beauty of its natural surroundings.",
   },
   {
     Icon: FiFeather,
-    title: "Bamboo Gardens",
-    description: "A sprawling 3.5-hectare landscape with around 26 bamboo species — Buddha's Belly, Thai, Japanese, and more.",
-  },
-  {
-    Icon: FiCoffee,
-    title: "Dining & Entertainment",
-    description: "Poolside restaurant and bar serving Asian and barbecue cuisine, a dessert station, and videoke.",
-  },
-  {
-    Icon: FiHeart,
-    title: "Wellness",
-    description: "On-site massage services, an open-air bath, and a hot tub to unwind after the year.",
-  },
-  {
-    Icon: FiMic,
-    title: "Event Spaces",
-    description: "An air-conditioned function hall with sound system and projector for our year end program.",
+    title: "Peaceful Mountain Setting",
+    description: "Nestled in the quiet, cool mountains of Megcawayan, Calinan — far from the city noise.",
   },
 ];
 
@@ -167,7 +155,7 @@ export default function YearEndPartyContent() {
                 className="inline-flex items-center gap-2 border border-brand-blue/40 bg-brand-blue/10 text-brand-blue text-sm font-body font-medium px-4 py-1.5 rounded-full mb-5"
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-brand-blue animate-pulse" />
-                2nd Annual · Dec. 12–14, 2026
+                2nd Annual · Dec. 13–14, 2026
               </motion.div>
 
               <motion.h1
@@ -190,7 +178,7 @@ export default function YearEndPartyContent() {
                 className="font-body text-gray-400 max-w-xl mb-8"
                 style={{ fontSize: "1.05rem", lineHeight: "1.75" }}
               >
-                Three days of spring water, bamboo groves, games, good food, and the people who made this year
+                Two days of mountain views, a private villa, games, good food, and the people who made this year
                 happen. Let&apos;s close out 2026 together.
               </motion.p>
 
@@ -260,8 +248,8 @@ export default function YearEndPartyContent() {
         <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
           <SectionHeading
             eyebrow="The Venue"
-            title="Davao Bamboo Sanctuary & Ecological Park"
-            subtitle="Tucked in Barangay Malagos, Davao City — a natural spring pool, adventure activities, and cozy accommodations surrounded by lush bamboo groves."
+            title="Villa de Eduardo"
+            subtitle="Nestled in the peaceful mountains of Megcawayan, Calinan, Davao City — a luxurious private villa that blends modern amenities with breathtaking natural surroundings and stunning panoramic views."
           />
 
           <div className="flex flex-col lg:flex-row gap-8 lg:gap-10 items-center lg:items-start">
@@ -279,7 +267,7 @@ export default function YearEndPartyContent() {
                 src={VENUE_VIDEO_URL}
                 width={267}
                 height={476}
-                title="Davao Bamboo Sanctuary and Ecological Park video"
+                title="Villa de Eduardo video"
                 style={{ border: "none", overflow: "hidden" }}
                 scrolling="no"
                 allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
@@ -320,7 +308,7 @@ export default function YearEndPartyContent() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 font-heading text-sm font-semibold text-brand-blue hover:underline underline-offset-4"
             >
-              View the park on Facebook
+              View the villa on Facebook
               <FiExternalLink size={14} />
             </a>
           </div>
@@ -465,8 +453,8 @@ export default function YearEndPartyContent() {
                 <li className="flex gap-3">
                   <FiCreditCard size={18} className="text-brand-blue flex-shrink-0 mt-0.5" />
                   <p className="font-body text-sm text-gray-600">
-                    <span className="font-semibold text-brand-dark">₱2,000 downpayment</span> or{" "}
-                    <span className="font-semibold text-brand-dark">₱4,000 full payment</span> per person.
+                    <span className="font-semibold text-brand-dark">₱1,500 downpayment</span> or{" "}
+                    <span className="font-semibold text-brand-dark">₱3,000 full payment</span> per person.
                     Bringing someone? The amount doubles for 1 pip and triples for 2. Attach a screenshot of
                     your receipt. Scan the QR code below to pay.
                   </p>
@@ -480,8 +468,8 @@ export default function YearEndPartyContent() {
                 <li className="flex gap-3">
                   <FiCalendar size={18} className="text-brand-blue flex-shrink-0 mt-0.5" />
                   <p className="font-body text-sm text-gray-600">
-                    <span className="font-semibold text-brand-dark">Dec. 12–14, 2026</span> at Davao Bamboo
-                    Sanctuary and Ecological Park.
+                    <span className="font-semibold text-brand-dark">Dec. 13–14, 2026</span> at Villa de Eduardo,
+                    Calinan, Davao City. Check-in is 2 PM, check-out is 11 AM.
                   </p>
                 </li>
               </ul>

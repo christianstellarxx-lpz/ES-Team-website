@@ -3,7 +3,7 @@
 
 export const SHIRT_PRICE = 500;
 export const SHIRT_MAX_QUANTITY = 10;
-export const SHIRT_WEAR_DAY = "Day 3 of the Year End Getaway, Dec. 14, 2026";
+export const SHIRT_WEAR_DAY = "Day 2 of the Year End Getaway, Dec. 14, 2026";
 
 export const SHIRT_SIZES: Record<string, string[]> = {
   "Men's Cut": ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
